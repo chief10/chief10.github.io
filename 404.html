@@ -1,24 +1,52 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found — Quark</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="Quark logo" width="32" height="32">
+        <span>Quark</span>
+        <span class="brand-tag">Media Studio &amp; Publisher</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/">Overview</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
+  <main class="hero">
+    <div class="container">
+      <div class="eyebrow">404 · Not Found</div>
+      <h1>That page doesn’t exist on vanmeurs.io.</h1>
+      <p class="hero-lead">Use the links below to view Quark’s overview, Privacy Policy, or Terms of Service.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/">Quark Overview</a>
+        <a class="btn btn-secondary" href="/privacy/">Privacy Policy</a>
+        <a class="btn btn-secondary" href="/terms/">Terms of Service</a>
+      </div>
+    </div>
+  </main>
 
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Quark</strong> · Operated by Michael Van Meurs · <a href="mailto:privacy@vanmeurs.io">privacy@vanmeurs.io</a>
+      </div>
+      <div class="footer-links">
+        <a href="/">Overview</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

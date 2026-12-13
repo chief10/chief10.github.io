@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Quark</title>
+  <meta name="description" content="Privacy Policy explaining how Quark accesses, stores, protects, and uses connected social media account data.">
+  <link rel="canonical" href="https://www.vanmeurs.io/privacy/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="Quark logo" width="32" height="32">
+        <span>Quark</span>
+        <span class="brand-tag">Media Studio &amp; Publisher</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/">Overview</a>
+        <a href="/privacy/" aria-current="page">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-wrap">
+    <div class="container">
+      <header class="doc-header">
+        <div class="eyebrow">Data Governance</div>
+        <h1>Privacy Policy</h1>
+        <p class="doc-meta">Effective Date: December 13, 2026 · Last Updated: December 13, 2026 · Operator: Michael Van Meurs</p>
+      </header>
+
+      <article class="doc-body">
+        <h2>1. Overview &amp; Scope</h2>
+        <p>
+          This Privacy Policy explains how <strong>Quark</strong> ("Quark," "we," "us," or "our"), operated by Michael Van Meurs at <code>vanmeurs.io</code>, accesses, stores, uses, and protects information in connection with our automated media production studio, cloud publishing scheduler, and public informational website.
+        </p>
+        <div class="callout">
+          <p>
+            <strong>Zero Public Website Tracking:</strong> The public website at <code>vanmeurs.io</code> does not use analytics cookies, advertising pixels, behavioral trackers, or public user registration forms.
+          </p>
+        </div>
+
+        <h2>2. Account Data Quark Accesses</h2>
+        <p>
+          When an authorized account owner connects a social media channel or publishing integration (such as Instagram/Meta, YouTube, TikTok, Buffer, Facebook, or Pinterest) to Quark, Quark accesses only the minimum account data required to verify the destination channel, publish approved content, and record delivery status:
+        </p>
+        <ul>
+          <li>
+            <strong>Account Identifiers &amp; Channel Metadata:</strong> Immutable platform account, channel, or page IDs, display handles/usernames, and publishing capability flags used to verify that each media brand publishes strictly to its intended destination account.
+          </li>
+          <li>
+            <strong>Authorization Credentials &amp; OAuth Tokens:</strong> OAuth 2.0 access tokens, refresh tokens, token expiration metadata, and scoped API keys issued by the connected platform or scheduling provider. <strong>Quark never requests, collects, or stores raw social media account passwords.</strong>
+          </li>
+          <li>
+            <strong>Media &amp; Publication Payloads:</strong> Operator-approved video files (MP4), carousel images (JPEG/PNG), titles, captions, disclosures, scheduled UTC timestamps, and the resulting platform media IDs, container statuses, and public post permalinks.
+          </li>
+          <li>
+            <strong>Aggregated Post Performance Metrics:</strong> Where authorized by the connected account scopes, Quark reads post-level performance metrics (such as view counts, watch duration, completion rates, likes, comments, shares, and saves) to evaluate editorial quality. Quark does not collect private direct messages, contact lists, or personal profiles of audience members.
+          </li>
+        </ul>
+
+        <h2>3. How Quark Uses Account Data</h2>
+        <p>Quark uses connected account data solely for operator-initiated media production and publishing workflows:</p>
+        <ul>
+          <li>Authenticating connected brand channels and confirming token validity and publishing permissions prior to dispatch.</li>
+          <li>Staging, uploading, and scheduling approved short-form videos and editorial carousels at designated release slots.</li>
+          <li>Confirming remote publication state, preventing duplicate submissions after network interruptions, and honoring pause or cancellation commands.</li>
+          <li>Displaying post-publication delivery receipts and aggregated post performance summaries to the authorized operator.</li>
+        </ul>
+        <p>
+          <strong>No Sale, Advertising, or Unauthorized Sharing:</strong> Quark never sells, rents, licenses, or trades connected account data or OAuth tokens to third parties, never uses connected account data for targeted third-party advertising, and never uses private account data to train external foundation models.
+        </p>
+
+        <h2>4. How Quark Stores &amp; Protects Data</h2>
+        <ul>
+          <li>
+            <strong>Credential Isolation:</strong> OAuth tokens and API keys are stored strictly in access-controlled server environment configurations, operating-system secret keyrings, or restricted private operator databases encrypted in transit via TLS. Credentials are excluded from source-control repositories, client logs, and exported story packages.
+          </li>
+          <li>
+            <strong>Private Media Staging:</strong> Video and image masters staged for cloud scheduled publishing are stored in private Amazon S3 buckets with public bucket listing disabled. External platform ingestion (such as Meta Graph API media container creation) uses short-lived AWS Signature Version 4 (SigV4) presigned HTTPS URLs and automated lifecycle cleanup rules.
+          </li>
+          <li>
+            <strong>Operational Access Controls:</strong> The Quark studio console enforces local loopback boundaries or authenticated operator sessions with same-origin mutation checks, least-privilege IAM roles on the AWS Lambda scheduled publisher, and fail-closed per-brand isolation.
+          </li>
+        </ul>
+
+        <h2>5. Third-Party Platform &amp; API Disclosures</h2>
+        <p>
+          Quark interacts with official third-party infrastructure and publishing APIs solely to fulfill authorized production and publishing tasks:
+        </p>
+        <ul>
+          <li>
+            <strong>YouTube API Services &amp; Google User Data:</strong> Quark uses YouTube API Services to verify authorized YouTube channels, upload scheduled YouTube Shorts, and read channel/video publication status. Use of YouTube API Services is subject to the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>. Quark's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer" target="_blank">Google API Services User Data Policy</a>, including the Limited Use requirements.
+          </li>
+          <li>
+            <strong>Meta / Instagram Graph API:</strong> Used to create media containers, publish scheduled Reels and carousels, and verify published media permalinks on connected Instagram Business or Creator accounts.
+          </li>
+          <li>
+            <strong>TikTok &amp; Buffer APIs:</strong> Used to upload vertical video masters and schedule automatic custom-timed posts to authorized TikTok accounts.
+          </li>
+          <li>
+            <strong>Cloud &amp; Synthesis Providers:</strong> Amazon Web Services (private S3 storage, PostgreSQL database state, Lambda/EventBridge scheduling), ElevenLabs (scripted voice synthesis), and Google Gemini API (editorial research and visual planning). Only editorial script or prompt content—never connected social OAuth credentials—is sent to synthesis providers.
+          </li>
+        </ul>
+
+        <h2>6. Data Retention, Token Revocation &amp; Deletion</h2>
+        <p>
+          Connected account mappings, tokens, and release logs are retained only for as long as the integration remains active for scheduled publishing and audit reconciliation.
+        </p>
+        <ul>
+          <li>
+            <strong>Disconnecting &amp; Revoking Access:</strong> An account owner may pause or remove an integration within Quark at any time, or revoke Quark's OAuth permissions directly through the platform's security settings—including <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer" target="_blank">Google Account Permissions</a>, Meta Business Integrations settings, TikTok App Permissions settings, or Buffer account settings. Once revoked, Quark immediately ceases API calls for that credential.
+          </li>
+          <li>
+            <strong>Data Deletion Requests:</strong> To request deletion of stored account identifiers, OAuth tokens, staged cloud media, or publication records associated with your account, email <a href="mailto:privacy@vanmeurs.io">privacy@vanmeurs.io</a>. Verified deletion requests are completed promptly and within seven (7) calendar days.
+          </li>
+        </ul>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy to reflect operational, legal, or platform API changes. Any updates will be posted at <code>https://www.vanmeurs.io/privacy/</code> with a revised "Last Updated" date.
+        </p>
+
+        <h2>8. Contact Us</h2>
+        <p>
+          For questions regarding this Privacy Policy, data handling practices, or data deletion requests, contact:<br>
+          <strong>Michael Van Meurs (Quark Operator)</strong><br>
+          Email: <a href="mailto:privacy@vanmeurs.io">privacy@vanmeurs.io</a>
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Quark</strong> · Operated by Michael Van Meurs · <a href="mailto:privacy@vanmeurs.io">privacy@vanmeurs.io</a>
+      </div>
+      <div class="footer-links">
+        <a href="/">Overview</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

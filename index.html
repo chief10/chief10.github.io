@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quark — Automated Editorial Media Production &amp; Publishing</title>
+  <meta name="description" content="Quark is an operator-directed media studio and cloud publishing pipeline for researching, rendering, verifying, and scheduling original short-form videos and editorial carousels.">
+  <link rel="canonical" href="https://www.vanmeurs.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="Quark logo" width="32" height="32">
+        <span>Quark</span>
+        <span class="brand-tag">Media Studio &amp; Publisher</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/" aria-current="page">Overview</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Automated Editorial Pipeline</div>
+        <h1>Source-backed media production and scheduled multi-platform publishing.</h1>
+        <p class="hero-lead">
+          Quark is an operator-controlled editorial studio that turns verified research into illustrated multi-slide carousels and narrated vertical videos, enforces deterministic quality and approval gates, and schedules authorized releases across Instagram, YouTube, TikTok, Facebook, and Pinterest.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#capabilities">Explore Capabilities</a>
+          <a class="btn btn-secondary" href="/privacy/">Privacy &amp; Data Practices</a>
+          <a class="btn btn-secondary" href="/terms/">Terms of Service</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">01 / Automated Media Production</p>
+          <h2>From primary-source research to broadcast-ready visual masters</h2>
+          <p>
+            Every story and episode in Quark moves through a structured, reproducible pipeline that pairs automated composition with strict source verification and human editorial control.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-step">Stage 1 · Research &amp; Scripting</span>
+            <h3>Verified Editorial Planning</h3>
+            <p>
+              Maintains per-brand editorial backlogs, deduplicates prior topics, and ties every factual claim and statistic to primary public sources.
+            </p>
+            <ul>
+              <li>Claim-level citations from public filings, government statistics, and open-access museum or library archives</li>
+              <li>Brand-isolated editorial tone, visual rules, and microdollar cost budgets</li>
+              <li>Structured JSON slide plans and spoken narration scripts with zero arbitrary code execution</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-step">Stage 2 · Deterministic Rendering</span>
+            <h3>Animated Video &amp; Carousel Synthesis</h3>
+            <p>
+              Renders high-resolution multi-slide editorial packages and 30&nbsp;fps narrated vertical videos timed directly to measured word-level voice timestamps.
+            </p>
+            <ul>
+              <li><code>1080 × 1920</code> H.264/AAC vertical video masters rendered via HTML5 Canvas, Playwright, and FFmpeg</li>
+              <li>Data-driven maps, charts, timelines, diagrams, and multi-aspect carousels (<code>1080 × 1350</code>, <code>1080 × 1080</code>, <code>1000 × 1500</code>)</li>
+              <li>Provenance sidecars tracking open-license attribution and media hashes</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-step">Stage 3 · Fail-Closed QA</span>
+            <h3>Quality Gates &amp; Revision Safety</h3>
+            <p>
+              Inspects rendered frames and audio alignment before any release becomes eligible for scheduling or cloud dispatch.
+            </p>
+            <ul>
+              <li>Automated safe-zone, contrast, text-clipping, duration, and disclosure checks</li>
+              <li>Contact-sheet and opening-frame visual verification</li>
+              <li>Automatic approval invalidation whenever copy, timing, crops, or assets change</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publishing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">02 / Multi-Platform Cloud Publishing</p>
+          <h2>One unified release calendar across authorized brand channels</h2>
+          <p>
+            Once an episode or carousel package is approved, Quark reserves conflict-free publication slots and executes scheduled deliveries from an always-on cloud worker without requiring the local workstation to remain online.
+          </p>
+        </div>
+
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Destination</th>
+                <th>Formats Supported</th>
+                <th>Integration &amp; Verification Flow</th>
+                <th>Control Mode</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Instagram</strong></td>
+                <td>Reels (<code>9:16</code> MP4) &amp; Multi-Slide Carousels (<code>4:5</code> JPEG)</td>
+                <td>Official Meta / Instagram Graph API using private Amazon S3 SigV4 presigned staging, container health polling, and published media permalink verification.</td>
+                <td><span class="badge">OAuth Authorized</span></td>
+              </tr>
+              <tr>
+                <td><strong>YouTube</strong></td>
+                <td>YouTube Shorts (<code>9:16</code> MP4)</td>
+                <td>Official YouTube Data API v3 OAuth 2.0 resumable uploads with verified channel mapping, scheduled <code>status.publishAt</code> UTC timestamps, and post-publish status confirmation.</td>
+                <td><span class="badge">OAuth Authorized</span></td>
+              </tr>
+              <tr>
+                <td><strong>TikTok</strong></td>
+                <td>Vertical Video (<code>9:16</code> MP4) &amp; Photo Sequences</td>
+                <td>Authorized scheduling and direct media upload via official partner/API workflows (including Buffer GraphQL custom-scheduled automatic publishing) with post-ID receipt tracking.</td>
+                <td><span class="badge">Token Authorized</span></td>
+              </tr>
+              <tr>
+                <td><strong>Facebook &amp; Pinterest</strong></td>
+                <td>Square &amp; Portrait Editorial Cards</td>
+                <td>Platform-adapted master asset exports and scheduled release tracking with per-brand pause and cancellation safeguards.</td>
+                <td><span class="badge">Operator Gated</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <article class="card card-dark">
+            <span class="card-step">Managed Portfolio</span>
+            <h3>Strict Multi-Brand Isolation</h3>
+            <p>
+              Quark manages distinct original educational media brands—including <strong>Chokepoint Atlas</strong> (physical infrastructure, geography, and global logistics) and <strong>BusinessReportCrew</strong> (verifiable economics of everyday businesses)—mapping every brand to immutable destination account IDs, dedicated voice profiles, and independent pause switches so assets never cross accounts.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-step">Governance &amp; Transparency</span>
+            <h3>Account Data &amp; Usage Policies</h3>
+            <p>
+              Quark accesses only the OAuth scopes and account identifiers explicitly granted by the account owner to stage, schedule, publish, and measure approved media. Quark never sells account data, never stores raw platform passwords, and uses zero tracking cookies on this website.
+            </p>
+            <ul>
+              <li>Read the <a href="/privacy/">Privacy Policy</a> for full details on data access, storage, and deletion.</li>
+              <li>Read the <a href="/terms/">Terms of Service</a> for usage conditions and operator responsibilities.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Quark</strong> · Operated by Michael Van Meurs · <a href="mailto:privacy@vanmeurs.io">privacy@vanmeurs.io</a>
+      </div>
+      <div class="footer-links">
+        <a href="/">Overview</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
